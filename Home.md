@@ -8,6 +8,6 @@ Configurando para subir o projeto:
 
 4. Rode o comando dotnet ef database update
 
-5. Abra a pasta onde encontra-se o projeto do front = GerenciadorDeTarefas.Front e rode o comando npm install
+5. Abra a pasta onde encontra-se o projeto do front = GerenciadorDeTarefas.Front e rode o comando `npm install`
 
 
