@@ -10,4 +10,7 @@ Configurando para subir o projeto:
 
 5. Abra a pasta onde encontra-se o projeto do front = GerenciadorDeTarefas.Front e rode o comando `npm install`
 
+6. Execute o comando `npm start`
 
+
+ps.: Se ocorre alguma falha na execução, deve-se verificar se a url do front que aponta para o backend está apontando para http ou https e confirmar as portas.
